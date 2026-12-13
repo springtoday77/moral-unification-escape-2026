@@ -314,7 +314,7 @@ export default function App() {
                       onChange={(e) =>
                         setState((prev) => ({ ...prev, studentName: e.target.value }))
                       }
-                      placeholder="예) 1학년 3반 김평화"
+                      placeholder="예) 3100김도덕"
                       className="mt-1.5 h-12 w-full rounded-xl border border-slate-200 bg-slate-50/70 px-3.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-sky-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-sky-200"
                     />
                   </div>
